@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name" translatable="false">InterviewMirror</string>
+
+    <string name="tab_practice">Practice</string>
+    <string name="tab_history">History</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_profile">Profile</string>
+
+    <string name="practice_title">Prepare your interview</string>
+    <string name="job_title_label">Target position</string>
+    <string name="job_title_placeholder">e.g. Android intern</string>
+    <string name="language_label">Interview language</string>
+    <string name="start_interview">Generate my interview</string>
+    <string name="generating_questions">Preparing questions…</string>
+    <string name="question_bank_general">General</string>
+    <string name="question_bank_professional">Professional</string>
+    <string name="error_ai_unavailable">AI is unavailable, using the built-in questions only.</string>
+
+    <string name="history_empty">No interview yet. Your sessions will appear here.</string>
+    <string name="session_score">Score: %1$d / 100</string>
+
+    <string name="progress_placeholder">Your progress charts will appear here after a few sessions.</string>
+    <string name="profile_placeholder">Sign-in and settings will appear here.</string>
+
+    <string name="language_en">English</string>
+    <string name="language_fr">French</string>
+    <string name="language_zh">Chinese</string>
+</resources>

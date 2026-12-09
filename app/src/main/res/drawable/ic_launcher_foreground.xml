@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder icon: a microphone. Replace with the final logo later. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30a8,8 0,0 0,-8 8v16a8,8 0,0 0,16 0V38a8,8 0,0 0,-8 -8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,54a2,2 0,0 0,-4 0a10,10 0,0 1,-20 0a2,2 0,0 0,-4 0a14,14 0,0 0,12 13.85V74h-6a2,2 0,0 0,0 4h16a2,2 0,0 0,0 -4h-6v-6.15A14,14 0,0 0,68 54z" />
+</vector>

@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+app/build/
+# Firebase config and secrets stay out of git
+app/google-services.json
+*.jks
+*.keystore

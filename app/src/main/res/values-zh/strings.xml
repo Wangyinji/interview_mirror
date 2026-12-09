@@ -1,0 +1,26 @@
+<resources>
+    <string name="tab_practice">练习</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_progress">进步</string>
+    <string name="tab_profile">我的</string>
+
+    <string name="practice_title">准备你的面试</string>
+    <string name="job_title_label">目标岗位</string>
+    <string name="job_title_placeholder">例如：Android 实习生</string>
+    <string name="language_label">面试语言</string>
+    <string name="start_interview">生成我的面试</string>
+    <string name="generating_questions">正在准备问题…</string>
+    <string name="question_bank_general">常规</string>
+    <string name="question_bank_professional">专业</string>
+    <string name="error_ai_unavailable">AI 暂不可用，仅使用内置题库。</string>
+
+    <string name="history_empty">还没有面试记录，练习后会显示在这里。</string>
+    <string name="session_score">得分：%1$d / 100</string>
+
+    <string name="progress_placeholder">练习几次之后，这里会显示你的进步图表。</string>
+    <string name="profile_placeholder">登录和设置将显示在这里。</string>
+
+    <string name="language_en">英语</string>
+    <string name="language_fr">法语</string>
+    <string name="language_zh">中文</string>
+</resources>

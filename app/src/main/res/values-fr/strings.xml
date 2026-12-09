@@ -1,0 +1,26 @@
+<resources>
+    <string name="tab_practice">Entraînement</string>
+    <string name="tab_history">Historique</string>
+    <string name="tab_progress">Progrès</string>
+    <string name="tab_profile">Profil</string>
+
+    <string name="practice_title">Préparez votre entretien</string>
+    <string name="job_title_label">Poste visé</string>
+    <string name="job_title_placeholder">ex. Stagiaire Android</string>
+    <string name="language_label">Langue de l\'entretien</string>
+    <string name="start_interview">Générer mon entretien</string>
+    <string name="generating_questions">Préparation des questions…</string>
+    <string name="question_bank_general">Générale</string>
+    <string name="question_bank_professional">Métier</string>
+    <string name="error_ai_unavailable">L\'IA est indisponible, seules les questions intégrées sont utilisées.</string>
+
+    <string name="history_empty">Aucun entretien pour l\'instant. Vos sessions apparaîtront ici.</string>
+    <string name="session_score">Score : %1$d / 100</string>
+
+    <string name="progress_placeholder">Vos graphiques de progression apparaîtront après quelques sessions.</string>
+    <string name="profile_placeholder">La connexion et les paramètres apparaîtront ici.</string>
+
+    <string name="language_en">Anglais</string>
+    <string name="language_fr">Français</string>
+    <string name="language_zh">Chinois</string>
+</resources>
