@@ -4,6 +4,8 @@ AI mock interview coach for Android — II.3510 Mobile Development final project
 
 **Team:** LiZheng, WangYinji
 
+**Repository:** https://github.com/Wangyinji/interview_mirror
+
 The user picks a target position, an AI interviewer asks questions out loud, and the app analyses the
 answer (speaking pace, filler words, eye contact, content). Every session is stored so progress can be
 compared over time. Available in English, French and Chinese.
